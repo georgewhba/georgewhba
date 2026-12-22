@@ -40,13 +40,11 @@ The screenshots show sample data. Most of my repositories are private, and I can
 
 ## What I work with
 
-| | |
-|---|---|
-| **Web** | TypeScript, React, Next.js, Node.js, Tailwind CSS |
-| **Backend and data** | FastAPI, Express, Hono, PostgreSQL, Redis, Docker |
-| **Google Workspace** | Apps Script, Google Sheets |
-| **Automation** | WhatsApp Cloud API, Telegram bots, n8n |
-| **Machine learning** | Python, PyTorch, image matching, OCR |
+- **Web:** TypeScript, React, Next.js, Node.js, Tailwind CSS
+- **Backend and data:** FastAPI, Express, Hono, PostgreSQL, Redis, Docker
+- **Google Workspace:** Apps Script, Google Sheets
+- **Automation:** WhatsApp Cloud API, Telegram bots, n8n
+- **Machine learning:** Python, PyTorch, image matching, OCR
 
 ## بالعربي
 
