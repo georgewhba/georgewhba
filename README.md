@@ -7,11 +7,11 @@ Full-stack developer in Cairo, Egypt. I build the software a business uses every
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://souq-misr.netlify.app"><img src="images/souq-misr.jpg" alt="Souq Misr home page"></a>
+<a href="https://souq-misr.vercel.app"><img src="images/souq-misr.jpg" alt="Souq Misr home page"></a>
 <h3><a href="https://georgewhba.github.io/souq-misr/">Souq Misr</a></h3>
 <p>A marketplace where customers buy from several stores in one order. Each vendor runs their own store, and the owner manages commissions, refunds and payouts.</p>
 <p>React, TypeScript, Node.js, PostgreSQL</p>
-<p><a href="https://souq-misr.netlify.app">Open the live site</a></p>
+<p><a href="https://souq-misr.vercel.app">Open the live site</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://georgewhba.github.io/accounting/"><img src="images/accounting.jpg" alt="Accounting dashboard in Arabic"></a>
