@@ -24,7 +24,7 @@ Full-stack developer in Cairo, Egypt. I build the software a business uses every
 <td width="50%" valign="top">
 <a href="https://georgewhba.github.io/whatsapp-leads/"><img src="images/whatsapp-leads.jpg" alt="WhatsApp conversations screen in Arabic"></a>
 <h3><a href="https://georgewhba.github.io/whatsapp-leads/">WhatsApp lead platform</a></h3>
-<p>Answers new customers in Arabic or English, scores each lead, and passes the chat to a person when the question is about price or the AI is not sure.</p>
+<p>Answers new customers in Arabic or English, scores each lead, and passes the chat to a person for custom pricing or when the customer asks for one.</p>
 <p>Node.js, TypeScript, PostgreSQL, n8n, React</p>
 </td>
 <td width="50%" valign="top">
